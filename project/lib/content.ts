@@ -45,7 +45,7 @@ export const SITE = {
 export const CENTRES = [
   {
     name: 'Noida Centre',
-    image: 'https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkx5x9Ts8wisdewGy6Sw6PKeO46gwubcScUETBWsqIvKm5WsJbQZQjtUWuav8deckF5TcgGfXuk8ODdEwv9M7VfqJaZ4purZYgv-4mrTM1wtBUnr0LfcoonLQqVrulwCb8idapzPaH9yvGv=s1360-w1360-h1020-rw',
+    image: 'https://lh3.googleusercontent.com/grass-cs/AABkmLftLfmmBF0ejoSFkjM0-4zyCC3ToKlKu9KL6iDeHE9crdD5NMpTNedFXMhmhQ9NZlkXz_-F10SQ3KLMzFsrY4XXog13GIwjrnC2GysgmM2mDE_7w-I23VLoCiUCeQztmNuEMsZFpbS3I0Ci=w514-h240-k-no',
     area: 'Sector 18, Noida',
     address: 'Wave One, F20/15, opposite Radisson, Pocket G, Sector 18, Noida, Uttar Pradesh 201301',
     phone: '+91-85888 90203',
@@ -56,7 +56,7 @@ export const CENTRES = [
   {
     name: 'Indirapuram Centre',
     area: 'Indirapuram, Ghaziabad',
-    image: 'https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmpbgJUlIJr2lISYeJnj-YXjoxdFDMNOcjcwdwEZRLLRpc0ycJT3iiU30tSOwBXZKrW0UsRULS1x5ohQT94pM9BnFdlhNkhyeojnZWBHodjgn-Yy6C975URc30mTOGfTa8AD4GWv6DsOWAg=s1360-w1360-h1020-rw',
+    image: 'https://lh3.googleusercontent.com/grass-cs/AABkmLdzYmqjKNbh05gLOmx-ZW_tzTZiCMlSsSDluVvDXfktkBwIg0VGtsFN54D-X3YyK1OVUpogBqI6gsWjViAlqkB8f6-h_irzJ7g1POAw0GZ768-67t1dxLkxw1JdTFPz1AbiJvLVnVRZvj4R=w408-h543-k-no',
     address: '1st Floor, 333, Shakti Khand III, Indirapuram, Ghaziabad, Uttar Pradesh 201014',
     phone: '+91-85888 90202',
     phoneRaw: '+918588890202',
@@ -66,7 +66,7 @@ export const CENTRES = [
   {
     name: 'Karkardooma Delhi Centre',
     area: 'Karkardooma, East Delhi',
-    image: 'https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmRYFLoGdDJLnf6vO4EmJ3wwousZJHLeLkE3NhotSPU5YMOaMOdIJJQKjVVvDIFIJpEeCNsWLjrVk9t-b7HiUH3I6Uhk5XV0z1TCQ-yY6taxppeP8M_rBEsSogrA_XXqbofYQYL=s1360-w1360-h1020-rw',
+    image: 'https://lh3.googleusercontent.com/grass-cs/AABkmLcAaAa2GxFK_gSY9XVQzy8xK6DLhp8FPPYM09mgQlcj4iKC1NCn5jfaPaqlzCk57rcU7ZqQEuUKujCm9_sfistiBv0QLHldTb1DBB_PBuPW8qv6Wu-jNnK8epiHMrZtcw8UbQdxtUkesC67=w514-h240-k-no',
     address: 'SF 23 Aditya Mega Mall CBD, near Cross River Mall, Karkardooma, Shahdara, Delhi, 110032',
     phone: '+91-85888 90201',
     phoneRaw: '+918588890201',
