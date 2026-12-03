@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   title: 'Meet Our CLAT & AILET Faculty | CLAT Scholars',
   description:
     'Meet the CLAT Scholars faculty for CLAT & AILET preparation. Explore their qualifications and expertise in legal reasoning, English, GK, maths and logic.',
-  alternates: { canonical: 'https://www.clatscholars.com/faculty' },
+  alternates: { canonical: 'https://clatscholars.com/faculty' },
 };
 
 export default function FacultyPage() {

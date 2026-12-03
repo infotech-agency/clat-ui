@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   title: 'CLAT & AILET Coaching Admission | Apply to CLAT Scholars',
   description:
     'Apply for CLAT & AILET coaching at CLAT Scholars. Submit your admission enquiry for personal mentoring, online, offline batches and guidance from advocate-faculty.',
-  alternates: { canonical: 'https://www.clatscholars.com/admission' },
+  alternates: { canonical: 'https://clatscholars.com/admission' },
 };
 
 const STATS = [

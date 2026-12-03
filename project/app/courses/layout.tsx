@@ -8,7 +8,7 @@ export const metadata: Metadata = {
     'Explore CLAT & AILET courses for Class 11, Class 12 and droppers at CLAT Scholars. Choose online, offline or weekend batches. Get free counselling.',
 
   alternates: {
-    canonical: 'https://www.clatscholars.com/courses',
+    canonical: 'https://clatscholars.com/courses',
   },
 };
 

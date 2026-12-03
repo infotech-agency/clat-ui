@@ -8,7 +8,7 @@ export const metadata: Metadata = {
     'Read CLAT & AILET preparation tips, study strategies and exam updates from CLAT Scholars faculty. Find practical guidance for your law entrance preparation.',
 
   alternates: {
-    canonical: 'https://www.clatscholars.com/blog',
+    canonical: 'https://clatscholars.com/blog',
   },
 };
 

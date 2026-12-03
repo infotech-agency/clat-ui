@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   title: 'Contact CLAT Scholars | Noida, Indirapuram & Karkardooma Delhi Centres',
   description:
     'Contact CLAT Scholars for CLAT & AILET course enquiries and free counselling. Find phone numbers and centre addresses in Noida, Indirapuram and Karkardooma.',
-  alternates: { canonical: 'https://www.clatscholars.com/contact' },
+  alternates: { canonical: 'https://clatscholars.com/contact' },
 };
 
 export default function ContactPage() {

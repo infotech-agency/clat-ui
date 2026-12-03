@@ -8,7 +8,7 @@ export const metadata: Metadata = {
     'Explore CLAT Scholars student success stories and selections at National Law Universities and leading law colleges across India. Meet our successful alumni.',
 
   alternates: {
-    canonical: 'https://www.clatscholars.com/placements',
+    canonical: 'https://clatscholars.com/placements',
   },
 };
 

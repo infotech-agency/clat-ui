@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   title: ' About CLAT Scholars | CLAT & AILET Coaching in Delhi NCR',
   description:
     'Meet CLAT Scholars: advocate-led CLAT & AILET coaching with online, offline batches and personal mentoring. Explore our centres in Noida, Indirapuram and Karkardooma.',
-  alternates: { canonical: 'https://www.clatscholars.com/about' },
+  alternates: { canonical: 'https://clatscholars.com/about' },
 };
 
 export default function AboutPage() {

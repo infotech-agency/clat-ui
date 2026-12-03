@@ -8,7 +8,7 @@ export const metadata: Metadata = {
     'Watch CLAT Scholars students share their preparation experiences, coaching feedback and journeys to National Law Universities through video testimonials.',
 
   alternates: {
-    canonical: 'https://www.clatscholars.com/testimonials',
+    canonical: 'https://clatscholars.com/testimonials',
   },
 };
 

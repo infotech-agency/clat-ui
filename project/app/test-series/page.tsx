@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   title: 'CLAT & AILET Mock Test Series | Blossom by CLAT Scholars',
   description:
     ' Prepare with Blossom CLAT & AILET mock tests, detailed video solutions and one-on-one performance reviews. Explore packages with 5 to 100 practice tests.',
-  alternates: { canonical: 'https://www.clatscholars.com/test-series' },
+  alternates: { canonical: 'https://clatscholars.com/test-series' },
 };
 
 export default function TestSeriesPage() {

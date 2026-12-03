@@ -19,7 +19,7 @@ export async function generateMetadata({ params }: { params: { slug: string } })
     title: course.seo?.title || course.name,
     description: course.seo?.description || course.description,
     keywords: course.seo?.keywords,
-    alternates: { canonical: `https://www.clatscholars.com/courses/${course.slug}` },
+    alternates: { canonical: `https://clatscholars.com/courses/${course.slug}` },
     openGraph: {
       title: course.seo?.title || course.name,
       description: course.seo?.description || course.description,
